@@ -1,35 +1,41 @@
-# Sales Management System Analysis (SQL)
+# Sales Management System – SQL Project
 
-## Project Overview
-Dự án này xây dựng và phân tích cơ sở dữ liệu cho hệ thống Quản lý Bán hàng (Sales Management System). Mục tiêu là quản lý dữ liệu khách hàng, nhân viên, sản phẩm và hóa đơn, đồng thời thực hiện các truy vấn để đưa ra báo cáo kinh doanh.
+## 📌 Project Overview
+This project builds and analyzes a SQL database for a Sales Management System. It manages customers, employees, products, invoices, and performs business queries.
 
-## Tech Stack
-- **Database:** SQL Server
-- **Language:** T-SQL
-- **Skills:** Database Design, Normalization (3NF), Data Querying.
+## 🛠 Tech Stack
+- SQL Server
+- T‑SQL
+- Database Design (Normalization – 3NF)
 
-## Database Schema
-Hệ thống bao gồm các bảng chính được liên kết chặt chẽ (Primary Key & Foreign Key):
-- **KHACHHANG:** Thông tin khách hàng (Họ tên, Địa chỉ, Doanh số...).
-- **NHANVIEN:** Đội ngũ nhân viên bán hàng.
-- **SANPHAM:** Danh mục sản phẩm (Bút, Tập, Sổ tay...) và Nước sản xuất.
-- **HOADON & CTHD:** Ghi nhận giao dịch chi tiết và trị giá hóa đơn.
+## 📊 Database Schema
+The database includes:
+- `KHACHHANG`: Customer info
+- `NHANVIEN`: Sales staff
+- `SANPHAM`: Products
+- `HOADON` & `CTHD`: Invoices & invoice details
 
-## Key Features & Queries
-Dựa trên mã nguồn `CSDL_KT_D04.sql`, dự án thực hiện các tác vụ:
+## 🔍 Key Business Queries
+1. **Product Filtering**
+   - Filter products by category and price range
+   - *Sample insight:* Most popular product types within mid‑price range
 
-1. **Data Definition (DDL):**
-   - Tạo bảng và thiết lập ràng buộc toàn vẹn (Constraints).
-   - Thiết lập mối quan hệ giữa `HOADON` và `KHACHHANG`/`NHANVIEN`.
+2. **Sales Analysis**
+   - Sales by specific date / holiday
+   - *Sample insight:* Peak sales periods
 
-2. **Business Insights (Queries):**
-   - **Product Filtering:** Lọc danh sách sản phẩm theo đơn vị tính ("cây", "quyển") hoặc xuất xứ ("Trung Quốc") với khung giá 30.000 - 40.000 VNĐ.
-   - **Sales Analysis:** Truy xuất hóa đơn bán ra trong các ngày lễ (1/1/2007) hoặc theo tháng cụ thể.
-   - **Revenue Report:** Sắp xếp hóa đơn theo thời gian và trị giá giảm dần để theo dõi các giao dịch giá trị cao (`ORDER BY NGHD ASC, TRIGIA DESC`).
+3. **Revenue Report**
+   - Sorted invoices by date and amount
+   - *Sample insight:* Highest value transactions
 
-3. **Database Theory:**
-   - Áp dụng kỹ thuật chuẩn hóa dữ liệu (Normalization) để đạt dạng chuẩn 3NF, đảm bảo không trùng lặp và nhất quán dữ liệu.
+## 📌 How to Run
+1. Open `CSDL_KT_D04.sql` in SQL Server Management Studio
+2. Execute creation scripts
+3. Run queries in the documentation
 
-##  Contact
-- **Author:** Tran Thi Truc Xinh
-- **LinkedIn:** www.linkedin.com/in/tran-thi-truc-xinh-972072279
+## 📈 Example Outputs
+*(add screenshots or text results here)*
+
+## 🔗 Contact
+Author: Tran Thi Truc Xinh  
+LinkedIn: https://www.linkedin.com/in/tranthitrucxinh  
